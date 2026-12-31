@@ -1,0 +1,4 @@
+# Core needs nothing outside the Python standard library.
+# Optional extras (uncomment and install what you need):
+# sentence-transformers>=3.0   # real local embedding model (model = "sentence-transformers")
+# pypdf>=4.0                   # read PDF files

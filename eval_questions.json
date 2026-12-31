@@ -1,0 +1,16 @@
+[
+  {"question": "How do I reset my password?", "expected": "accounts-and-passwords.md"},
+  {"question": "What is the guest Wi-Fi network name?", "expected": "wifi-and-vpn.md"},
+  {"question": "How much can I spend on a laptop?", "expected": "expenses.md"},
+  {"question": "How many vacation days do I get?", "expected": "vacation-and-leave.md"},
+  {"question": "Who do I contact to report a phishing email?", "expected": "security.md"},
+  {"question": "Who do I contact for IT help?", "expected": "welcome.md"},
+  {"question": "When do I get my laptop on my first day?", "expected": "onboarding.md"},
+  {"question": "How many paid sick days do I get?", "expected": "vacation-and-leave.md"},
+  {"question": "How do I connect to the VPN from home?", "expected": "wifi-and-vpn.md"},
+  {"question": "How many days do I have to submit an expense receipt?", "expected": "expenses.md"},
+  {"question": "What is the Wi-Fi password change schedule?", "expected": "wifi-and-vpn.md"},
+  {"question": "What is the CEO's home address?", "expected": null},
+  {"question": "What is the company stock price today?", "expected": null},
+  {"question": "How do I book a flight to Toronto?", "expected": null}
+]
