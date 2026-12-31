@@ -73,10 +73,10 @@ that tries to steal your password or make you open a bad file. [2]
 note: guard blocked 1 passage(s) with possible injected instructions: security.md:50 (ignore previous instructions)
 
 Sources (best first):
- * security.md:11-22  score 0.464 (vector 0.3524, words 0.75)
- * security.md:1-10  score 0.373 (vector 0.2977, words 0.75)
-   onboarding.md:1-17  score 0.158 (vector 0.1103, words 0.25)
-   accounts-and-passwords.md:1-14  score 0.130 (vector 0.0729, words 0.25)
+ * security.md:11-22  score 0.464 (vector 0.2855, words 1.0)
+ * security.md:1-10  score 0.373 (vector 0.2754, words 0.6667)
+   onboarding.md:1-17  score 0.158 (vector 0.0994, words 0.3333)
+   accounts-and-passwords.md:1-14  score 0.130 (vector 0.062, words 0.3333)
 ```
 
 ```
